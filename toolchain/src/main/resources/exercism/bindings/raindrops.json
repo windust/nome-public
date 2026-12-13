@@ -1,0 +1,6 @@
+{
+  "module": "Raindrops",
+  "functions": {
+    "convert": {"params": [{"name": "number", "type": "Int"}], "returns": "String"}
+  }
+}

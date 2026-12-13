@@ -1,0 +1,18 @@
+module DifferenceOfSquares
+
+fn squareOfSum(number: Int): Int {
+  // Sum = N(N+1)/2
+  var sum = (number * (number + 1)) / 2
+  // Result = Sum * Sum
+  return sum * sum
+}
+
+fn sumOfSquares(number: Int): Int {
+  // Sum of Squares = N(N+1)(2N+1)/6
+  return (number * (number + 1) * (2 * number + 1)) / 6
+}
+
+fn differenceOfSquares(number: Int): Int {
+  // Difference = (Square of Sum) - (Sum of Squares)
+  return squareOfSum(number) - sumOfSquares(number)
+}

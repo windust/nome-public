@@ -1,0 +1,18 @@
+module Clinic
+
+type Day = Weekday | Weekend
+
+fn label(d: Day): String {
+  return switch (d) {
+    case Weekday -> "weekday";
+    case Weekend -> "weekend";
+  }
+}
+
+fn oldLabel(d: Day): String {
+  return "day"
+}
+
+fn isOpen(clinic: Clinic, d: Day): Bool {
+  return clinic.open
+}

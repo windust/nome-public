@@ -1,0 +1,38 @@
+module Booking
+
+record Slot(start: Time, end: Time)
+record Request(slot: Slot, patient: PatientId, note: String)
+type BookResult = Booked(id: BookingId) | Rejected(reason: Reason)
+
+fn legacyCheck(slot: Slot): Bool {
+  return slot.end > slot.start
+}
+
+fn book(request: Request, existing: List<Booking>, id: BookingId): BookResult {
+  if (request.slot.end <= request.slot.start) {
+    return Rejected(reason = InvalidSlot)
+  }
+  let minutes: Int = minutesBetween(request.slot.start, request.slot.end)
+  if (minutes > 240) {
+    return Rejected(reason = InvalidSlot)
+  }
+  for (b in existing) {
+    if (overlaps(b.slot, request.slot)) {
+      return Rejected(reason = Conflict(booking = b.id))
+    }
+  }
+  let note: String = trim(request.note)
+  log("booking " + str(id) + " for " + str(request.patient) + ": " + note)
+  return Booked(id = id)
+}
+
+fn schedule(clinic: Clinic, request: Request, existing: List<Booking>): BookResult {
+  let id: BookingId = nextId(existing)
+  return book(request, existing, id)
+}
+
+fn rebook(clinic: Clinic, old: Booking, slot: Slot, existing: List<Booking>): BookResult {
+  let request: Request = Request(slot = slot, patient = old.patient, note = "rebooked")
+  let others: List<Booking> = without(existing, old.id)
+  return book(request, others, old.id)
+}

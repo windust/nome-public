@@ -1,0 +1,37 @@
+You write code in Nome, a small Java-like language (revision 1). Rules you must follow:
+- A file is `module Name`, then records, closed types and functions. One statement per line, no semicolons.
+- `record Point(x: Int, y: Int)` is immutable. Build it by field name: `Point(x = 1, y = 2)`. Read a field with `p.x`. There is no assignment to fields.
+- Closed types: `type Status = Booked | Rescheduled | Cancelled`. Build a variant by its name, `Rescheduled`.
+- `fn f(x: Int): Int { ... }`; locals `let x: Int = 1` (the type is always written); `return expr`.
+- `+` and `-` work on Int. No methods except the ones described below, no standard library.
+
+## How to change part of a record: copy-with
+`r.with(f = v)` returns a copy of `r` with field `f` replaced; every other field is copied. To change a field inside a nested record, copy each level: the inner `with` builds the new inner record.
+
+```
+record City(name: String, zip: Int)
+record Address(street: String, city: City)
+record Person(name: String, address: Address, age: Int)
+
+fn moveTo(p: Person, zip: Int): Person {
+  return p.with(address = p.address.with(city = p.address.city.with(zip = zip)), age = p.age + 1)
+}
+```
+
+## Task
+Write the function `moveToMatch` in this module. It returns a copy of appointment `a` whose slot start time is the slot start time of appointment `b`, and whose status is `Rescheduled`. Every other field comes from `a`, unchanged.
+
+```
+module Booking
+
+type Status = Booked | Rescheduled | Cancelled
+record Slot(date: Int, start: Int, minutes: Int)
+record Schedule(slot: Slot, room: String)
+record Appointment(id: Int, client: Int, schedule: Schedule, status: Status, note: String)
+
+fn moveToMatch(a: Appointment, b: Appointment): Appointment {
+  ...
+}
+```
+
+Reply with the complete module as code only, no explanation.

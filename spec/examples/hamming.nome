@@ -1,0 +1,15 @@
+module Hamming
+
+// Hamming distance between two DNA strands of equal length: the Exercism "hamming" exercise
+// in revision 1 (it is also valid revision 0). The graded solution is toolchain/src/test/resources/solutions/hamming.nome.
+
+fn distance(a: String, b: String): Int {
+  if (len(a) != len(b)) { fail("strands must be of equal length") }
+  var count: Int = 0
+  var i: Int = 0
+  while (i < len(a)) {
+    if (a[i] != b[i]) { count = count + 1 }
+    i = i + 1
+  }
+  return count
+}

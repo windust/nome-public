@@ -1,0 +1,45 @@
+{
+  "exercise": "nested",
+  "cases": [
+    {
+      "uuid": "00000000-0000-0000-0000-000000000001",
+      "description": "top level",
+      "property": "f",
+      "input": {"n": 1},
+      "expected": 1
+    },
+    {
+      "description": "a group",
+      "cases": [
+        {
+          "uuid": "00000000-0000-0000-0000-000000000002",
+          "description": "in group",
+          "property": "f",
+          "input": {"n": 2},
+          "expected": 2
+        },
+        {
+          "description": "a nested group",
+          "cases": [
+            {
+              "uuid": "00000000-0000-0000-0000-000000000003",
+              "description": "deep, replaced below",
+              "property": "f",
+              "input": {"n": 3},
+              "expected": 30
+            },
+            {
+              "uuid": "00000000-0000-0000-0000-000000000004",
+              "reimplements": "00000000-0000-0000-0000-000000000003",
+              "description": "deep, replacement",
+              "property": "f",
+              "input": {"n": 3},
+              "expected": 3,
+              "scenarios": ["deep"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

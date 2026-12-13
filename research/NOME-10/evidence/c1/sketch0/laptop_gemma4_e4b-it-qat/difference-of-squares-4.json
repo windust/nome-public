@@ -1,0 +1,38 @@
+{
+  "exercise": "difference-of-squares",
+  "grammar": "sketch0",
+  "status": "parse_error",
+  "cases": [],
+  "diagnostics": [
+    {
+      "line": 4,
+      "column": 3,
+      "message": "let s needs a type: write let s: <Type> = ..."
+    },
+    {
+      "line": 9,
+      "column": 3,
+      "message": "let n_plus_1 needs a type: write let n_plus_1: <Type> = ..."
+    },
+    {
+      "line": 10,
+      "column": 3,
+      "message": "let two_n_plus_1 needs a type: write let two_n_plus_1: <Type> = ..."
+    },
+    {
+      "line": 11,
+      "column": 3,
+      "message": "let numerator needs a type: write let numerator: <Type> = ..."
+    },
+    {
+      "line": 16,
+      "column": 3,
+      "message": "let s1_sq needs a type: write let s1_sq: <Type> = ..."
+    },
+    {
+      "line": 17,
+      "column": 3,
+      "message": "let s2 needs a type: write let s2: <Type> = ..."
+    }
+  ]
+}

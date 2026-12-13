@@ -1,0 +1,23 @@
+{
+  "exercise": "raindrops",
+  "grammar": "sketch0-infer",
+  "status": "compile_error",
+  "cases": [],
+  "diagnostics": [
+    {
+      "line": 7,
+      "column": 5,
+      "message": "cannot assign a value to final variable result"
+    },
+    {
+      "line": 10,
+      "column": 5,
+      "message": "cannot assign a value to final variable result"
+    },
+    {
+      "line": 13,
+      "column": 5,
+      "message": "cannot assign a value to final variable result"
+    }
+  ]
+}

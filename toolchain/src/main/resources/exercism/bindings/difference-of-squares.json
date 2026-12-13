@@ -1,0 +1,8 @@
+{
+  "module": "DifferenceOfSquares",
+  "functions": {
+    "squareOfSum": {"params": [{"name": "number", "type": "Int"}], "returns": "Int"},
+    "sumOfSquares": {"params": [{"name": "number", "type": "Int"}], "returns": "Int"},
+    "differenceOfSquares": {"params": [{"name": "number", "type": "Int"}], "returns": "Int"}
+  }
+}

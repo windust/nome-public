@@ -1,0 +1,27 @@
+module DifferenceOfSquares
+
+fn squareOfSum(number: Int): Int {
+  var currentSum: Int = 0
+  var i: Int = 1
+  while (i <= number) {
+    currentSum = currentSum + i
+    i = i + 1
+  }
+  return currentSum * currentSum
+}
+
+fn sumOfSquares(number: Int): Int {
+  var currentSumOfSquares: Int = 0
+  var i: Int = 1
+  while (i <= number) {
+    currentSumOfSquares = currentSumOfSquares + (i * i)
+    i = i + 1
+  }
+  return currentSumOfSquares
+}
+
+fn differenceOfSquares(number: Int): Int {
+  let s1Squared: Int = squareOfSum(number)
+  let s2: Int = sumOfSquares(number)
+  return s1Squared - s2
+}

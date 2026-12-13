@@ -1,0 +1,12 @@
+module ReverseString
+
+fn reverse(value: String): String {
+  let n: Int = len(value)
+  var i: Int = n - 1
+  var reversed: String = ""
+  while (i >= 0) {
+    reversed = reversed + value[i]
+    i = i - 1
+  }
+  return reversed
+}

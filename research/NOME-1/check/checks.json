@@ -1,0 +1,109 @@
+{
+  "c1": {
+    "N": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "C": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "K": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "Ki": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "B": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "T": {
+      "true": [
+        "Booking.makeValidSlot"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    }
+  },
+  "c2": {
+    "N": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "Crot": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    }
+  },
+  "c3": {
+    "N": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook",
+        "Reasons.describe"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "K": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook",
+        "Reasons.describe"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    },
+    "KR": {
+      "true": [
+        "Booking.validate",
+        "Booking.rebook",
+        "Reasons.describe"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+module DifferenceOfSquares
+
+fn squareOfSum(number: Int): Int {
+  let n: Int = number
+  let sum: Int = n * (n + 1) / 2
+  return sum * sum
+}
+
+fn sumOfSquares(number: Int): Int {
+  let n: Int = number
+  // Formula for sum of squares: N(N+1)(2N+1) / 6
+  let numerator: Int = n * (n + 1) * (2 * n + 1)
+  return numerator / 6
+}
+
+fn differenceOfSquares(number: Int): Int {
+  let sqSum: Int = squareOfSum(number)
+  let sumSq: Int = sumOfSquares(number)
+  return sqSum - sumSq
+}

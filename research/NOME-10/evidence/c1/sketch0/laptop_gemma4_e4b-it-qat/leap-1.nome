@@ -1,0 +1,7 @@
+module Leap
+
+fn leapYear(year: Int): Bool {
+  // A year is a leap year if it is divisible by 4,
+  // unless it is divisible by 100 but not by 400.
+  return ((year % 4 == 0) && (year % 100 != 0)) || (year % 400 == 0)
+}
