@@ -1,0 +1,13 @@
+{
+  "exercise": "difference-of-squares",
+  "grammar": "sketch0",
+  "status": "parse_error",
+  "cases": [],
+  "diagnostics": [
+    {
+      "line": 6,
+      "column": 3,
+      "message": "let sum needs a type: write let sum: <Type> = ..."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+module DifferenceOfSquares
+
+fn squareOfSum(number: Int): Int {
+  // Calculates S = N * (N + 1) / 2 and then returns S * S
+  var sum = number * (number + 1) / 2
+  return sum * sum
+}
+
+fn sumOfSquares(number: Int): Int {
+  var sum = 0
+  var i = 1
+  while (i <= number) {
+    sum = sum + i * i
+    i = i + 1
+  }
+  return sum
+}
+
+fn differenceOfSquares(number: Int): Int {
+  let sos = squareOfSum(number)
+  let ss = sumOfSquares(number)
+  return sos - ss
+}

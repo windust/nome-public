@@ -1,0 +1,95 @@
+module Tour
+
+// Every construct of revision 1, one per function. SpecExamplesTest parses, translates and
+// compiles this file, so it stays true to the toolchain.
+
+record Point(x: Int, y: Int)
+record Booking(id: Int, status: Status)
+
+type Status = Active | Cancelled
+type Reason = InvalidSlot | Conflict(booking: Int)
+
+fn origin(): Point {
+  return Point(x = 0, y = 0)
+}
+
+fn cancel(b: Booking): Booking {
+  return b.with(status = Cancelled)
+}
+
+fn httpStatus(r: Reason): Int {
+  return match (r) {
+    InvalidSlot => 400
+    Conflict(id) => 409
+  }
+}
+
+fn conflictWith(b: Booking): Reason {
+  return Conflict(booking = b.id)
+}
+
+fn between(n: Int, low: Int, high: Int): Bool {
+  return low <= n && n <= high
+}
+
+fn isOrigin(p: Point): Bool {
+  return p == origin()
+}
+
+fn manhattan(p: Point, q: Point): Int {
+  var dx: Int = p.x - q.x
+  var dy: Int = p.y - q.y
+  if (dx < 0) { dx = -dx }
+  if (dy < 0) { dy = -dy }
+  return dx + dy
+}
+
+fn sign(n: Int): String {
+  if (n < 0) {
+    return "negative"
+  } else if (n == 0) {
+    return "zero"
+  } else {
+    return "positive"
+  }
+}
+
+fn sumTo(limit: Int): Int {
+  var total: Int = 0
+  var i: Int = 1
+  while (i <= limit) {
+    total = total + i
+    i = i + 1
+  }
+  return total
+}
+
+fn largest(xs: List<Int>): Int {
+  if (len(xs) == 0) { fail("no numbers") }
+  var best: Int = xs[0]
+  var i: Int = 1
+  while (i < len(xs)) {
+    if (xs[i] > best) { best = xs[i] }
+    i = i + 1
+  }
+  return best
+}
+
+fn firstIsVowel(word: String): Bool {
+  if (len(word) == 0) { fail("empty word") }
+  let c: String = word[0]
+  return c == "a" || c == "e" || c == "i" || c == "o" || c == "u"
+}
+
+fn report(): String {
+  let xs: List<Int> = [4, 9, 2]
+  return "largest is " + str(largest(xs)) + "\n"
+}
+
+fn quoted(): String {
+  return "she said \"hi\" and left\\"
+}
+
+fn precedence(): Bool {
+  return 1 + 2 * 3 == 7 && !(10 % 4 == 1)
+}

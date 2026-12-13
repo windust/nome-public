@@ -1,0 +1,47 @@
+You write code in Nome, a small Java-like language (revision 1). Rules you must follow:
+- A file is `module Name`, then records, closed types and functions. One statement per line, no semicolons.
+- `record Point(x: Int, y: Int)` is immutable. Build it by field name: `Point(x = 1, y = 2)`. Read a field with `p.x`. There is no assignment to fields.
+- Closed types: `type Status = Booked | Rescheduled | Cancelled`. Build a variant by its name, `Rescheduled`.
+- `fn f(x: Int): Int { ... }`; locals `let x: Int = 1` (the type is always written); `return expr`.
+- `+` and `-` work on Int. No methods except the ones described below, no standard library.
+
+## How to call a function
+Every argument is passed by parameter name: `area(width = 3, height = 4)` for `fn area(width: Int, height: Int): Int`. Named arguments may come in any order.
+
+## Task
+This module compiles today. The signature of `book` changes to:
+
+```
+fn book(practice: Int, client: Int, location: Int, minutes: Int, start: Int): Appointment
+```
+
+`location` is new, and `minutes` now comes before `start`. Update the three callers:
+- `bookFromForm` passes the form's location;
+- `bookFollowUp` passes the previous appointment's location;
+- `bookIntake` gets a new last parameter `locationId: Int` and passes it.
+Every caller must keep passing the same values as before for the other parameters. Do not change `book` or the records.
+
+```
+module Booking
+
+record BookingForm(practice: Int, client: Int, location: Int, start: Int, minutes: Int)
+record Appointment(practice: Int, client: Int, location: Int, start: Int, minutes: Int)
+
+fn book(practice: Int, client: Int, start: Int, minutes: Int): Appointment {
+  ...
+}
+
+fn bookFromForm(f: BookingForm): Appointment {
+  return book(practice = f.practice, client = f.client, start = f.start, minutes = f.minutes)
+}
+
+fn bookFollowUp(prev: Appointment, nextStart: Int): Appointment {
+  return book(practice = prev.practice, client = prev.client, start = nextStart, minutes = prev.minutes)
+}
+
+fn bookIntake(practiceId: Int, clientId: Int): Appointment {
+  return book(practice = practiceId, client = clientId, start = 540, minutes = 50)
+}
+```
+
+Reply with the three updated caller functions as code only, no explanation.

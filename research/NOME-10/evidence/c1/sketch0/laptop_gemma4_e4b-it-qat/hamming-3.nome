@@ -1,0 +1,13 @@
+module Hamming
+
+fn distance(a: String, b: String): Int {
+  if (len(a) != len(b)) { fail("strands must be of equal length") }
+  var count: Int = 0
+  let n: Int = len(a)
+  var i: Int = 0
+  while (i < n) {
+    if (a[i] != b[i]) { count = count + 1 }
+    i = i + 1
+  }
+  return count
+}

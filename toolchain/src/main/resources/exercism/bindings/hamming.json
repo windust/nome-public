@@ -1,0 +1,9 @@
+{
+  "module": "Hamming",
+  "functions": {
+    "distance": {
+      "params": [{"name": "strand1", "type": "String"}, {"name": "strand2", "type": "String"}],
+      "returns": "Int"
+    }
+  }
+}

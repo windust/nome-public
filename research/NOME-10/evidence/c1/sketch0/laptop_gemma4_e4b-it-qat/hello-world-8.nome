@@ -1,0 +1,4 @@
+module HelloWorld
+fn hello(): String {
+  return "Hello, World!"
+}

@@ -1,0 +1,33 @@
+{
+  "laptop/gemma4:e4b-it-qat": {
+    "hello-world": {
+      "passed": 9,
+      "final:passed": 9
+    },
+    "reverse-string": {
+      "passed": 6,
+      "final:passed": 7,
+      "failed": 2,
+      "final:failed": 2,
+      "compile_error": 1
+    },
+    "leap": {
+      "passed": 9,
+      "final:passed": 9
+    },
+    "raindrops": {
+      "passed": 8,
+      "final:passed": 9,
+      "compile_error": 1
+    },
+    "difference-of-squares": {
+      "passed": 8,
+      "final:passed": 9,
+      "parse_error": 1
+    },
+    "hamming": {
+      "passed": 9,
+      "final:passed": 9
+    }
+  }
+}

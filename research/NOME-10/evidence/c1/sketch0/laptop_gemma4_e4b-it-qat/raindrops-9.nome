@@ -1,0 +1,27 @@
+module Raindrops
+
+fn convert(number: Int): String {
+  var result: String = ""
+
+  // Check divisibility by 3
+  if (number % 3 == 0) {
+    result = result + "Pling"
+  }
+
+  // Check divisibility by 5
+  if (number % 5 == 0) {
+    result = result + "Plang"
+  }
+
+  // Check divisibility by 7
+  if (number % 7 == 0) {
+    result = result + "Plong"
+  }
+
+  // If no sounds were added, return the number as a string
+  if (result == "") {
+    return str(number)
+  } else {
+    return result
+  }
+}

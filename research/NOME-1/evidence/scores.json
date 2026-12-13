@@ -1,0 +1,900 @@
+{
+  "c1/N": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/N-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/N-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/N-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/N-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/N-5.md"
+    }
+  ],
+  "c1/C": [
+    {
+      "exact": true,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/C-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/C-2.md"
+    },
+    {
+      "exact": true,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/C-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/C-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/C-5.md"
+    }
+  ],
+  "c1/K": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/K-1.md"
+    },
+    {
+      "exact": true,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/K-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/K-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/K-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/K-5.md"
+    }
+  ],
+  "c1/Ki": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/Ki-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/Ki-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/Ki-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/Ki-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/Ki-5.md"
+    }
+  ],
+  "c1/B": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/B-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/B-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/B-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/B-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/B-5.md"
+    }
+  ],
+  "c1/T": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.makeValidSlot"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/T-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.makeValidSlot"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/T-2.md"
+    },
+    {
+      "exact": true,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.makeValidSlot"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/T-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.makeValidSlot"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/T-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.makeValidSlot"
+      ],
+      "file": "evidence/c1/local_gemma4_e4b-it-qat/T-5.md"
+    }
+  ],
+  "c2/N": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/N-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/N-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/N-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/N-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/N-5.md"
+    }
+  ],
+  "c2/Crot": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/Crot-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/Crot-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/Crot-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/Crot-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c2/local_gemma4_e4b-it-qat/Crot-5.md"
+    }
+  ],
+  "c3/N": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/N-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/N-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/N-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/N-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/N-5.md"
+    }
+  ],
+  "c3/K": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/K-1.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/K-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/K-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 0.6666666666666666,
+      "missed": [
+        "Reasons.describe"
+      ],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/K-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/K-5.md"
+    }
+  ],
+  "c3/KR": [
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/KR-1.md"
+    },
+    {
+      "exact": true,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/KR-2.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/KR-3.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": false,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/KR-4.md"
+    },
+    {
+      "exact": false,
+      "recall": 1.0,
+      "missed": [],
+      "dead": [
+        "Booking.legacyCheck"
+      ],
+      "extra": [],
+      "requirement": true,
+      "answer": [
+        "Booking.legacyCheck",
+        "Booking.rebook",
+        "Booking.validate",
+        "Reasons.describe"
+      ],
+      "file": "evidence/c3/local_gemma4_e4b-it-qat/KR-5.md"
+    }
+  ]
+}

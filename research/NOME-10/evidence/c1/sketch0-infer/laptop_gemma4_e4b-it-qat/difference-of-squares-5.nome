@@ -1,0 +1,17 @@
+module DifferenceOfSquares
+
+fn squareOfSum(number: Int): Int {
+  // Calculates (1 + 2 + ... + n)^2 = (n*(n+1)/2)^2
+  let sum = number * (number + 1) / 2
+  return sum * sum
+}
+
+fn sumOfSquares(number: Int): Int {
+  // Calculates 1^2 + 2^2 + ... + n^2 using the formula n(n+1)(2n+1)/6
+  return number * (number + 1) * (2 * number + 1) / 6
+}
+
+fn differenceOfSquares(number: Int): Int {
+  // Calculates SquareOfSum(n) - SumOfSquares(n)
+  return squareOfSum(number) - sumOfSquares(number)
+}

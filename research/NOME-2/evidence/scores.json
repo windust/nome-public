@@ -1,0 +1,359 @@
+{
+ "c1/L": {
+  "L-1.md": {
+   "status": "apply_error",
+   "problems": [
+    "expect mismatch at booking.nome:32-32"
+   ]
+  },
+  "L-2.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "L-3.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "L-4.md": {
+   "status": "apply_error",
+   "problems": [
+    "expect mismatch at booking.nome:7-7"
+   ]
+  },
+  "L-5.md": {
+   "status": "apply_error",
+   "problems": [
+    "expect mismatch at booking.nome:11-11"
+   ]
+  },
+  "L-6.md": {
+   "status": "fail",
+   "problems": [
+    "incomplete: auditLine",
+    "regression: auditLine",
+    "incomplete: describe",
+    "regression: describe",
+    "incomplete: httpStatus",
+    "regression: httpStatus"
+   ]
+  },
+  "L-7.md": {
+   "status": "apply_error",
+   "problems": [
+    "expect mismatch at reasons.nome:7-9"
+   ]
+  },
+  "L-8.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "L-9.md": {
+   "status": "apply_error",
+   "problems": [
+    "expect mismatch at booking.nome:11-11"
+   ]
+  },
+  "L-10.md": {
+   "status": "pass",
+   "problems": []
+  }
+ },
+ "c1/S": {
+  "S-1.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for book: unbalanced braces"
+   ]
+  },
+  "S-2.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for httpStatus: unbalanced braces"
+   ]
+  },
+  "S-3.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for describe: unbalanced braces"
+   ]
+  },
+  "S-4.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-5.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-6.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-7.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-8.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for httpStatus: unbalanced braces"
+   ]
+  },
+  "S-9.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-10.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for describe: unbalanced braces"
+   ]
+  }
+ },
+ "c1/P": {
+  "P-1.md": {
+   "status": "apply_error",
+   "problems": [
+    "bad statement index None"
+   ]
+  },
+  "P-2.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-3.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-4.md": {
+   "status": "apply_error",
+   "problems": [
+    "bad statement index 3"
+   ]
+  },
+  "P-5.md": {
+   "status": "apply_error",
+   "problems": [
+    "bad statement index None"
+   ]
+  },
+  "P-6.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload at book/params: not a single params node"
+   ]
+  },
+  "P-7.md": {
+   "status": "apply_error",
+   "problems": [
+    "stale or wrong hash for schedule: 37b116"
+   ]
+  },
+  "P-8.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload at book/params: not a single params node"
+   ]
+  },
+  "P-9.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload at book/params: not a single params node"
+   ]
+  },
+  "P-10.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload at book/params: not a single params node"
+   ]
+  }
+ },
+ "c1/T": {
+  "T-1.md": {
+   "status": "fail",
+   "problems": [
+    "incomplete: rebook",
+    "incomplete: schedule"
+   ]
+  },
+  "T-2.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed node: {'name': 'open', 'value': {'kind': 'Ref', 'name': 'opensAt'}}"
+   ]
+  },
+  "T-3.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed Path node: sequence item 0: expected str instance, dict found"
+   ]
+  },
+  "T-4.md": {
+   "status": "apply_error",
+   "problems": [
+    "no JSON array in reply"
+   ]
+  },
+  "T-5.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed Path node: sequence item 0: expected str instance, dict found"
+   ]
+  },
+  "T-6.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "T-7.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "T-8.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed node: {'name': 'open', 'type': 'Time'}"
+   ]
+  },
+  "T-9.md": {
+   "status": "fail",
+   "problems": [
+    "incomplete: rebook",
+    "incomplete: schedule"
+   ]
+  },
+  "T-10.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed node: {'name': 'open', 'type': 'Ref'}"
+   ]
+  }
+ },
+ "c2/S-FRESH": {
+  "S-FRESH-1.md": {
+   "status": "apply_error",
+   "problems": [
+    "stale or wrong hash for book: 37b116"
+   ]
+  },
+  "S-FRESH-2.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-FRESH-3.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-FRESH-4.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-FRESH-5.md": {
+   "status": "pass",
+   "problems": []
+  }
+ },
+ "c2/S-BARE": {
+  "S-BARE-1.md": {
+   "status": "fail",
+   "problems": [
+    "regression: book"
+   ]
+  },
+  "S-BARE-2.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for describe: unbalanced braces"
+   ]
+  },
+  "S-BARE-3.md": {
+   "status": "fail",
+   "problems": [
+    "regression: book"
+   ]
+  },
+  "S-BARE-4.md": {
+   "status": "fail",
+   "problems": [
+    "regression: book"
+   ]
+  },
+  "S-BARE-5.md": {
+   "status": "fail",
+   "problems": [
+    "regression: book"
+   ]
+  }
+ },
+ "c2/P-BARE": {
+  "P-BARE-1.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-BARE-2.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-BARE-3.md": {
+   "status": "apply_error",
+   "problems": [
+    "no JSON array in reply"
+   ]
+  },
+  "P-BARE-4.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-BARE-5.md": {
+   "status": "pass",
+   "problems": []
+  }
+ },
+ "c3/S": {
+  "S-1.md": {
+   "status": "apply_error",
+   "problems": [
+    "malformed payload for describe: unbalanced braces"
+   ]
+  },
+  "S-2.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-3.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-4.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "S-5.md": {
+   "status": "pass",
+   "problems": []
+  }
+ },
+ "c3/P": {
+  "P-1.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-2.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-3.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-4.md": {
+   "status": "pass",
+   "problems": []
+  },
+  "P-5.md": {
+   "status": "apply_error",
+   "problems": [
+    "bad statement index None"
+   ]
+  }
+ }
+}

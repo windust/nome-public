@@ -1,0 +1,7 @@
+type: specs.openrewrite.org/v1beta/recipe
+name: nome11.RenameFiveArgBook
+displayName: Rename the 5-argument AppointmentService.book
+recipeList:
+  - org.openrewrite.java.ChangeMethodName:
+      methodPattern: office.AppointmentService book(long, long, java.time.LocalDate, java.time.LocalTime, int)
+      newMethodName: bookWithLength

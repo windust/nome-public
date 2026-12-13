@@ -1,0 +1,25 @@
+module Raindrops
+
+fn convert(number: Int): String {
+  var result = ""
+
+  if (number % 3 == 0) {
+    result = result + "Pling"
+  }
+  
+  if (number % 5 == 0) {
+    result = result + "Plang"
+  }
+  
+  if (number % 7 == 0) {
+    result = result + "Plong"
+  }
+
+  let sounds_present = len(result) > 0
+  
+  if (sounds_present) {
+    return result
+  } else {
+    return str(number)
+  }
+}

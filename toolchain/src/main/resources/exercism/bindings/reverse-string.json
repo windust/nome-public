@@ -1,0 +1,7 @@
+{
+  "module": "ReverseString",
+  "functions": {
+    "reverse": {"params": [{"name": "value", "type": "String"}], "returns": "String"}
+  },
+  "excludedScenarios": ["unicode"]
+}

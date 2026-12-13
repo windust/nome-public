@@ -1,0 +1,22 @@
+module ReverseString
+
+fn prefix(s: String): String {
+  var result = ""
+  let n = len(s) - 1
+  var i = 0
+  while (i < n) {
+    result = result + s[i]
+    i = i + 1
+  }
+  return result
+}
+
+fn reverse(value: String): String {
+  let n = len(value)
+  if (n == 0) {
+    return ""
+  }
+  
+  let last = value[n - 1]
+  return reverse(prefix(value)) + last
+}

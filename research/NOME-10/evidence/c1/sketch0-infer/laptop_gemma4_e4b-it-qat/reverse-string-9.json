@@ -1,0 +1,13 @@
+{
+  "exercise": "reverse-string",
+  "grammar": "sketch0-infer",
+  "status": "compile_error",
+  "cases": [],
+  "diagnostics": [
+    {
+      "line": 10,
+      "column": 5,
+      "message": "cannot assign a value to final variable reversedStr"
+    }
+  ]
+}

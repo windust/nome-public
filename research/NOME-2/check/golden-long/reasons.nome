@@ -1,0 +1,21 @@
+module Reasons
+
+type Reason = InvalidSlot | Conflict(booking: BookingId) | TooLong(minutes: Int) | Closed | NoRoom | NoStaff(role: Role) | Duplicate(booking: BookingId) | PatientBlocked | Holiday(name: String) | TooSoon(hours: Int) | TooLate(days: Int) | Maintenance | OutsideHours(open: Time)
+
+fn describe(r: Reason): String {
+  return switch (r) {
+    case InvalidSlot -> "invalidslot";
+    case Conflict(x) -> "conflict" + " " + str(x);
+    case TooLong(x) -> "tooLong" + " " + str(x);
+    case Closed -> "closed";
+    case NoRoom -> "noroom";
+    case NoStaff(x) -> "noStaff" + " " + str(x);
+    case Duplicate(x) -> "duplicate" + " " + str(x);
+    case PatientBlocked -> "patientblocked";
+    case Holiday(x) -> "holiday" + " " + str(x);
+    case TooSoon(x) -> "tooSoon" + " " + str(x);
+    case TooLate(x) -> "tooLate" + " " + str(x);
+    case Maintenance -> "maintenance";
+    case OutsideHours(open) -> "outside opening hours, opens at " + str(open);
+  }
+}

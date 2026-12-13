@@ -1,0 +1,3 @@
+{
+  "local": {"base_url": "http://localhost:11434", "api_key_env": null, "num_ctx": 16384}
+}
